@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Recruitment-Project/1.0.0": {
+        "runtime": {
+          "Recruitment-Project.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Recruitment-Project/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
